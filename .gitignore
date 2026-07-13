@@ -14,6 +14,10 @@ env/
 .idea/
 
 # 日志和临时文件
+log/
+logs/
+**/log/
+**/logs/
 *.log
 *.tmp
 *.swp
