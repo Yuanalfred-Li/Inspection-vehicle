@@ -1,0 +1,3 @@
+Type: vehicle_can_msg/msg/VehicleStatus
+Publisher count: 1
+Subscription count: 0

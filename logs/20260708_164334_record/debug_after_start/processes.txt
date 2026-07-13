@@ -1,0 +1,4 @@
+nvidia      4325 68.0  2.8 978460 222552 ?       Sl   16:14  21:25 /home/nvidia/ros2_humble_main/install/fast_lio_use_map/lib/fast_lio_use_map/fastlio_mapping --ros-args --params-file /home/nvidia/ros2_humble_main/install/fast_lio_use_map/share/fast_lio_use_map/config/mid360.yaml --params-file /tmp/launch_params_379difye
+nvidia      6456  0.0  0.0  12836  4004 pts/0    S+   16:43   0:00 /bin/bash /home/nvidia/yuan_ws/scripts/start_record_yuan.sh /home/nvidia/yuan_ws/routes/7.8_01.yaml
+nvidia      6719  0.0  0.0  12836  3652 pts/0    S+   16:44   0:00 /bin/bash /home/nvidia/yuan_ws/scripts/collect_debug_yuan.sh /home/nvidia/yuan_ws/logs/20260708_164334_record/debug_after_start
+nvidia      7385  3.2  0.7 841852 59296 pts/0    Sl+  16:45   0:00 /usr/bin/python3 -c from ros2cli.daemon.daemonize import main; main() --name ros2-daemon --ros-domain-id 0 --rmw-implementation rmw_fastrtps_cpp

@@ -1,0 +1,23 @@
+header:
+  stamp:
+    sec: 1783394379
+    nanosec: 33812490
+  frame_id: gps_link
+status:
+  status: -1
+  service: 1
+latitude: 34.80978204569
+longitude: 113.47617648055
+altitude: 118.424
+position_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+position_covariance_type: 0
+---

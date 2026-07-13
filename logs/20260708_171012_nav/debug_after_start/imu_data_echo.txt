@@ -1,0 +1,52 @@
+A message was lost!!!
+	total count change:1
+	total count: 1---
+header:
+  stamp:
+    sec: 1783501880
+    nanosec: 152108521
+  frame_id: imu_link
+orientation:
+  x: -0.05163
+  y: -0.00559
+  z: 0.99731
+  w: 0.05177
+orientation_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+angular_velocity:
+  x: 3.804817769347639e-05
+  y: -0.0001605702911834783
+  z: -3.0892327760299636e-05
+angular_velocity_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+linear_acceleration:
+  x: 0.08437
+  y: -0.29955
+  z: 9.7645
+linear_acceleration_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+---

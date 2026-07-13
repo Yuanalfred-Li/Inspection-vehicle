@@ -1,0 +1,7 @@
+WARNING: topic [/cmd_vel] does not appear to be published yet
+average rate: 20.050
+	min: 0.047s max: 0.052s std dev: 0.00103s window: 21
+average rate: 20.032
+	min: 0.047s max: 0.052s std dev: 0.00094s window: 42
+average rate: 20.021
+	min: 0.047s max: 0.052s std dev: 0.00091s window: 62

@@ -1,0 +1,49 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 日志和临时文件
+*.log
+*.tmp
+*.swp
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量和敏感文件
+.env
+*.key
+*.pem
+*.crt
+
+# 视频和大型数据
+*.mp4
+*.webm
+*.avi
+*.bag
+*.db3
+
+# AI 模型文件
+*.pt
+*.pth
+*.onnx
+*.hbm
+*.engine
+
+# ROS 2 编译目录
+build/
+install/
+log/

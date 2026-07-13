@@ -1,0 +1,3 @@
+Type: geometry_msgs/msg/PoseStamped
+Publisher count: 1
+Subscription count: 0

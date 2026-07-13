@@ -1,0 +1,23 @@
+header:
+  stamp:
+    sec: 1783587854
+    nanosec: 495402585
+  frame_id: ''
+current_speed_rpm: -32000.0
+current_steering_angle_deg: -400.0
+current_brake_pedal: 0
+current_parking_brake: 1
+current_control_mode: 1
+headlamp_state: false
+left_net_state: false
+left_turn_state: false
+right_net_state: false
+right_turn_state: false
+flash_light_state: false
+brake_light_state: false
+emergency_stop_state: false
+net_launch_state: false
+battery_voltage: 4584.39990234375
+battery_current: 2252.699951171875
+battery_soc: 0
+---

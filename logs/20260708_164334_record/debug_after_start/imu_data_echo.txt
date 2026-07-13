@@ -1,0 +1,49 @@
+header:
+  stamp:
+    sec: 1783500284
+    nanosec: 70029256
+  frame_id: imu_link
+orientation:
+  x: 0.05184
+  y: 0.00878
+  z: -0.99478
+  w: 0.08741
+orientation_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+angular_velocity:
+  x: 4.7822021504644627e-05
+  y: -0.0001619665545850738
+  z: -3.420845333908886e-05
+angular_velocity_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+linear_acceleration:
+  x: 0.09906
+  y: -0.2929
+  z: 9.76874
+linear_acceleration_covariance:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+---

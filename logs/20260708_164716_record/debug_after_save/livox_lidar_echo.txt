@@ -1,0 +1,120 @@
+header:
+  stamp:
+    sec: 1783500771
+    nanosec: 848552480
+  frame_id: livox_frame
+height: 1
+width: 19968
+fields:
+- name: x
+  offset: 0
+  datatype: 7
+  count: 1
+- name: y
+  offset: 4
+  datatype: 7
+  count: 1
+- name: z
+  offset: 8
+  datatype: 7
+  count: 1
+- name: intensity
+  offset: 12
+  datatype: 7
+  count: 1
+- name: tag
+  offset: 16
+  datatype: 2
+  count: 1
+- name: line
+  offset: 17
+  datatype: 2
+  count: 1
+- name: timestamp
+  offset: 18
+  datatype: 8
+  count: 1
+is_bigendian: false
+point_step: 26
+row_step: 519168
+data:
+- 121
+- 233
+- 230
+- 63
+- 0
+- 0
+- 0
+- 190
+- 217
+- 206
+- 119
+- 62
+- 0
+- 0
+- 80
+- 65
+- 0
+- 0
+- 0
+- 171
+- 170
+- 128
+- 68
+- 192
+- 184
+- 67
+- 6
+- 129
+- 213
+- 63
+- 57
+- 180
+- 200
+- 189
+- 236
+- 81
+- 56
+- 62
+- 0
+- 0
+- 136
+- 65
+- 0
+- 1
+- 19
+- 171
+- 170
+- 128
+- 68
+- 192
+- 184
+- 67
+- 125
+- 63
+- 197
+- 63
+- 188
+- 116
+- 147
+- 189
+- 182
+- 243
+- 253
+- 61
+- 0
+- 0
+- 152
+- 65
+- 0
+- 2
+- 39
+- 171
+- 170
+- 128
+- 68
+- 192
+- 184
+- 67
+- 139
+- 108

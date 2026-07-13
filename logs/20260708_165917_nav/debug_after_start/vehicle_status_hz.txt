@@ -1,0 +1,5 @@
+WARNING: topic [/vehicle/status] does not appear to be published yet
+average rate: 19.962
+	min: 0.034s max: 0.082s std dev: 0.00834s window: 21
+average rate: 19.980
+	min: 0.034s max: 0.082s std dev: 0.00598s window: 42

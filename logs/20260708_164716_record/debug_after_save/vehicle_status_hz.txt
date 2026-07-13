@@ -1,0 +1,6 @@
+WARNING: topic [/vehicle/status] does not appear to be published yet
+average rate: 19.996
+	min: 0.048s max: 0.053s std dev: 0.00081s window: 22
+average rate: 19.996
+	min: 0.048s max: 0.053s std dev: 0.00079s window: 42
+failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130

@@ -1,0 +1,3 @@
+Type: sensor_msgs/msg/PointCloud2
+Publisher count: 0
+Subscription count: 1

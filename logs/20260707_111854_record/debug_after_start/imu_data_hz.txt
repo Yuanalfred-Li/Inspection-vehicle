@@ -1,0 +1,5 @@
+WARNING: topic [/imu/data] does not appear to be published yet
+average rate: 100.011
+	min: 0.009s max: 0.011s std dev: 0.00019s window: 101
+average rate: 100.003
+	min: 0.009s max: 0.011s std dev: 0.00021s window: 202

@@ -1,0 +1,3 @@
+WARNING: topic [/local_odom_yuan] does not appear to be published yet
+average rate: 73.624
+	min: 0.001s max: 0.331s std dev: 0.03705s window: 75

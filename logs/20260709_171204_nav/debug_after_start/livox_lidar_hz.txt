@@ -1,0 +1,1 @@
+Cannot echo topic '/livox/lidar', as it contains more than one type: [livox_ros_driver2/msg/CustomMsg, sensor_msgs/msg/PointCloud2]

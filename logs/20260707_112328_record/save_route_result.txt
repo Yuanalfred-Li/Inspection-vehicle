@@ -1,0 +1,5 @@
+requester: making request: std_srvs.srv.Trigger_Request()
+
+response:
+std_srvs.srv.Trigger_Response(success=True, message='saved 0 points to /home/nvidia/yuan_ws/routes/test_route.yaml')
+
