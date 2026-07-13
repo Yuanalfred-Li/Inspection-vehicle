@@ -1,6 +1,0 @@
-/keyboard_controller
-/laser_mapping
-/livox_lidar_publisher
-/mins200_tcp_demo_node
-/serial_twist_publisher
-/vehicle_interface_node

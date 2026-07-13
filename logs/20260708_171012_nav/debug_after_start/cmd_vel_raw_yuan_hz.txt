@@ -1,5 +1,0 @@
-WARNING: topic [/cmd_vel_raw_yuan] does not appear to be published yet
-average rate: 9.993
-	min: 0.099s max: 0.101s std dev: 0.00034s window: 11
-average rate: 10.000
-	min: 0.099s max: 0.101s std dev: 0.00031s window: 22

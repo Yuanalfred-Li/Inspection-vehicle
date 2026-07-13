@@ -1,1 +1,0 @@
-WARNING: topic [/local_pose_yuan] does not appear to be published yet

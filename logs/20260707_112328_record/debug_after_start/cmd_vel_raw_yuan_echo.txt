@@ -1,2 +1,0 @@
-Could not determine the type for the passed topic
-WARNING: topic [/cmd_vel_raw_yuan] does not appear to be published yet

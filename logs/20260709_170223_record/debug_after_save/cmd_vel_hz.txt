@@ -1,1 +1,0 @@
-WARNING: topic [/cmd_vel] does not appear to be published yet

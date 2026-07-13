@@ -1,3 +1,0 @@
-Type: ['livox_ros_driver2/msg/CustomMsg', 'sensor_msgs/msg/PointCloud2']
-Publisher count: 1
-Subscription count: 1

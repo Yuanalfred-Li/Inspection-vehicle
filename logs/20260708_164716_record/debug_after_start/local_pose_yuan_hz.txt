@@ -1,5 +1,0 @@
-WARNING: topic [/local_pose_yuan] does not appear to be published yet
-average rate: 100.054
-	min: 0.008s max: 0.012s std dev: 0.00077s window: 101
-average rate: 100.046
-	min: 0.007s max: 0.013s std dev: 0.00074s window: 202

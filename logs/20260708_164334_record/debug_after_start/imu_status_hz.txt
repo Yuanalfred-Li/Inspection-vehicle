@@ -1,3 +1,0 @@
-WARNING: topic [/imu/status] does not appear to be published yet
-average rate: 1.155
-	min: 0.798s max: 0.900s std dev: 0.04829s window: 3

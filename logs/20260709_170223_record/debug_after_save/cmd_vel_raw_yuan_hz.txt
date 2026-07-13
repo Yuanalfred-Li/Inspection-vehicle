@@ -1,1 +1,0 @@
-WARNING: topic [/cmd_vel_raw_yuan] does not appear to be published yet

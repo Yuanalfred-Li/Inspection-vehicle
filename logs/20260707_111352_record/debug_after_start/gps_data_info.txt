@@ -1,3 +1,0 @@
-Type: sensor_msgs/msg/NavSatFix
-Publisher count: 1
-Subscription count: 2

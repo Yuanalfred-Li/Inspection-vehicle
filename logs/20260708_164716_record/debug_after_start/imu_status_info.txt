@@ -1,3 +1,0 @@
-Type: msg_out/msg/ImuStatus
-Publisher count: 1
-Subscription count: 1

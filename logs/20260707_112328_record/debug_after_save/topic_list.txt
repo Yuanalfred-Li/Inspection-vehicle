@@ -1,7 +1,0 @@
-/joint_states
-/livox/lidar
-/parameter_events
-/robot_description
-/rosout
-/tf
-/tf_static

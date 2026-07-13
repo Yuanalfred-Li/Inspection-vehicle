@@ -1,1 +1,0 @@
-WARNING: topic [/local_odom_yuan] does not appear to be published yet

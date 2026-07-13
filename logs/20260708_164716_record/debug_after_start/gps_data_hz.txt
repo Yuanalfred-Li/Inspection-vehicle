@@ -1,7 +1,0 @@
-average rate: 100.098
-	min: 0.009s max: 0.011s std dev: 0.00028s window: 102
-average rate: 100.051
-	min: 0.008s max: 0.012s std dev: 0.00034s window: 203
-average rate: 100.029
-	min: 0.008s max: 0.012s std dev: 0.00030s window: 303
-failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241

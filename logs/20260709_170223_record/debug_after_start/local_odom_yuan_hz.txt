@@ -1,7 +1,0 @@
-average rate: 72.688
-	min: 0.001s max: 0.334s std dev: 0.03765s window: 74
-average rate: 86.191
-	min: 0.001s max: 0.334s std dev: 0.02464s window: 174
-average rate: 90.803
-	min: 0.001s max: 0.334s std dev: 0.01963s window: 275
-failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130

@@ -1,7 +1,0 @@
-WARNING: topic [/livox/lidar] does not appear to be published yet
-average rate: 10.026
-	min: 0.097s max: 0.102s std dev: 0.00140s window: 12
-average rate: 10.014
-	min: 0.097s max: 0.102s std dev: 0.00119s window: 23
-average rate: 10.009
-	min: 0.097s max: 0.103s std dev: 0.00137s window: 33

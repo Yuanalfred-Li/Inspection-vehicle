@@ -1,3 +1,0 @@
-WARNING: topic [/gps/data] does not appear to be published yet
-average rate: 100.122
-	min: 0.008s max: 0.013s std dev: 0.00061s window: 102

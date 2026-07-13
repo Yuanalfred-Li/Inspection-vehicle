@@ -1,1 +1,0 @@
-WARNING: topic [/livox/lidar] does not appear to be published yet
